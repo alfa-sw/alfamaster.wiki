@@ -1,12 +1,15 @@
 Welcome to the file_master_online wiki!
 
 **Install VirtualEnv**
+
 `virtualenv myenv`
 
 **Install requirements.txt**
+
 `pip install -r requirements.txt`
 
-Dump db
+**Dump db**
+
 `./dump_local_data db`
 
 ## NOTE
