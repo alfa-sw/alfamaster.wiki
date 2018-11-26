@@ -16,8 +16,11 @@ Welcome to the file_master_online wiki!
 modificare l'user del DB per permettere il dump ed il load
 
 autenticarsi come utente POSTGRES
+
 `sudo -u postgres psql`
 
-`postgres=# CREATE ROLE galasso SUPERUSER;
-postgres=# ALTER DATABASE alfamaster OWNER TO galasso;
-postgres=# ALTER ROLE "galasso" WITH LOGIN;`
+`postgres=# CREATE ROLE galasso SUPERUSER;`
+
+`postgres=# ALTER DATABASE alfamaster OWNER TO galasso;`
+
+`postgres=# ALTER ROLE "galasso" WITH LOGIN;`
