@@ -1,0 +1,1 @@
+aggiungere folder 'logs' -> la sua mancanza solleva eccezione 
