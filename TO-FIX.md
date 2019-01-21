@@ -1,6 +1,7 @@
 aggiungere folder 'logs' -> la sua mancanza solleva eccezione 
 
 ++++++++++++++++++++
+
 product.css
 
 #input_grid2 {
